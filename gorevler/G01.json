@@ -1,0 +1,11 @@
+{
+  "gorev_no": "G01",
+  "kategori": "genel - metin işleme",
+  "zorluk": "kolay",
+  "fonksiyon_adi": "count_words",
+  "fonksiyon_imzasi": "def count_words(text: str) -> int:",
+  "istem_en": "Write a Python function with the following signature:\n\ndef count_words(text: str) -> int:\n\nThe function returns the number of words in the given text. Words are separated by one or more whitespace characters (spaces, tabs, newlines). Leading and trailing whitespace is ignored. If the text is empty or contains only whitespace, return 0. If the input is not a string, raise a TypeError. Use exactly the function name and signature given above.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\n\ndef count_words(text: str) -> int:\n\nFonksiyon, verilen metindeki kelime sayısını döndürür. Kelimeler bir veya daha fazla boşluk karakteriyle (boşluk, sekme, yeni satır) ayrılır. Baştaki ve sondaki boşluklar dikkate alınmaz. Metin boşsa veya yalnızca boşluk karakterlerinden oluşuyorsa 0 döndür. Girdi bir string değilse TypeError fırlat. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "test_dosyasi": "testler/test_G01.py",
+  "referans_dosyasi": "referans/G01.py"
+}
