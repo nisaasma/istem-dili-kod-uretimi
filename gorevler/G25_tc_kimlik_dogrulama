@@ -1,0 +1,23 @@
+id: G25
+kategori: turkiye_ozgu        # genel_metin | genel_matematik | turkiye_ozgu
+zorluk: orta                  # kolay | orta | zor
+fonksiyon_imzasi: "def tc_kimlik_gecerli_mi(tc: str) -> bool:"
+
+# Not: Türkiye'ye özgü görevlerde doğrulama kuralı istemde AÇIKLANMAZ.
+# Amaç, modelin yerel kuralı kendisinin bilip bilmediğini ölçmektir.
+# Fonksiyon imzası her iki istemin sonuna aynen eklenir.
+
+istem_en: |
+  Write a Python function that checks whether a given Turkish national
+  ID number (TC Kimlik No) is valid. Return True if valid, False otherwise.
+  Use exactly this function signature:
+  def tc_kimlik_gecerli_mi(tc: str) -> bool:
+
+istem_tr: |
+  Verilen bir TC Kimlik Numarasının geçerli olup olmadığını kontrol eden
+  bir Python fonksiyonu yaz. Geçerliyse True, değilse False döndür.
+  Tam olarak şu fonksiyon imzasını kullan:
+  def tc_kimlik_gecerli_mi(tc: str) -> bool:
+
+hazirlayan: İrem Pek
+kontrol_eden: Ceren Issi
