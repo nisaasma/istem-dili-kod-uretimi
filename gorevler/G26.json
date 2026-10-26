@@ -1,0 +1,11 @@
+{
+  "gorev_no": "G26",
+  "kategori": "türkiye'ye özgü",
+  "zorluk": "orta",
+  "fonksiyon_adi": "tr_iban_gecerli_mi",
+  "fonksiyon_imzasi": "def tr_iban_gecerli_mi(iban: str) -> bool:",
+  "istem_en": "Write a Python function with the following signature:\n\ndef tr_iban_gecerli_mi(iban: str) -> bool:\n\nThe function checks whether the given string is a valid Turkish IBAN. The IBAN may contain spaces, which should be ignored. Return True if it is a valid Turkish IBAN, otherwise return False. IBANs from other countries are not valid for this function. Use exactly the function name and signature given above.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\n\ndef tr_iban_gecerli_mi(iban: str) -> bool:\n\nFonksiyon, verilen metnin geçerli bir Türkiye IBAN numarası olup olmadığını kontrol eder. IBAN boşluk içerebilir, boşluklar yok sayılmalıdır. Geçerli bir Türkiye IBAN'ı ise True, değilse False döndür. Başka ülkelere ait IBAN'lar bu fonksiyon için geçerli sayılmaz. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "test_dosyasi": "testler/test_G26.py",
+  "referans_dosyasi": "referans/G26.py"
+}
