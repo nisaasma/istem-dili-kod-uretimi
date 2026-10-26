@@ -1,0 +1,11 @@
+{
+  "gorev_no": "G28",
+  "kategori": "türkiye'ye özgü",
+  "zorluk": "kolay",
+  "fonksiyon_adi": "cep_telefonu_normalize",
+  "fonksiyon_imzasi": "def cep_telefonu_normalize(numara: str) -> str | None:",
+  "istem_en": "Write a Python function with the following signature:\n\ndef cep_telefonu_normalize(numara: str) -> str | None:\n\nThe function takes a Turkish mobile phone number written by a user and converts it to the standard international format, for example \"+905321234567\" (a plus sign followed only by digits, no spaces). The input may be written with or without the country code, with or without a leading zero, and may contain spaces, hyphens and parentheses. If the input is not a valid Turkish mobile phone number (for example a landline number, a number from another country, or a number with the wrong number of digits), return None. Use exactly the function name and signature given above.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\n\ndef cep_telefonu_normalize(numara: str) -> str | None:\n\nFonksiyon, kullanıcının yazdığı bir Türkiye cep telefonu numarasını standart uluslararası biçime çevirir, örneğin \"+905321234567\" (artı işareti ve ardından yalnızca rakamlar, boşluksuz). Girdi ülke koduyla veya ülke kodu olmadan, başında sıfırla veya sıfır olmadan yazılmış olabilir; boşluk, tire ve parantez içerebilir. Girdi geçerli bir Türkiye cep telefonu numarası değilse (örneğin sabit hat numarası, başka bir ülkenin numarası veya hane sayısı yanlış bir numara) None döndür. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "test_dosyasi": "testler/test_G28.py",
+  "referans_dosyasi": "referans/G28.py"
+}
