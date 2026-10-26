@@ -1,0 +1,11 @@
+{
+  "gorev_no": "G29",
+  "kategori": "türkiye'ye özgü",
+  "zorluk": "kolay",
+  "fonksiyon_adi": "tl_bicimlendir",
+  "fonksiyon_imzasi": "def tl_bicimlendir(tutar: float) -> str:",
+  "istem_en": "Write a Python function with the following signature:\n\ndef tl_bicimlendir(tutar: float) -> str:\n\nThe function formats the given amount (zero or positive) as a Turkish Lira amount using the number format used in Turkey. Always show exactly two decimal places. Put the Turkish Lira symbol (₺) after the number, separated by one space. Use exactly the function name and signature given above.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\n\ndef tl_bicimlendir(tutar: float) -> str:\n\nFonksiyon, verilen tutarı (sıfır veya pozitif) Türkiye'de kullanılan sayı biçimiyle bir Türk Lirası tutarı olarak biçimlendirir. Her zaman tam olarak iki ondalık basamak göster. Türk Lirası sembolünü (₺) sayının sonuna, araya bir boşluk koyarak ekle. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "test_dosyasi": "testler/test_G29.py",
+  "referans_dosyasi": "referans/G29.py"
+}
