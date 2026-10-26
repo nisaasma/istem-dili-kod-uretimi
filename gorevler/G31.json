@@ -1,0 +1,11 @@
+{
+  "gorev_no": "G31",
+  "kategori": "türkiye'ye özgü",
+  "zorluk": "kolay",
+  "fonksiyon_adi": "turkce_buyuk_harf",
+  "fonksiyon_imzasi": "def turkce_buyuk_harf(metin: str) -> str:",
+  "istem_en": "Write a Python function with the following signature:\n\ndef turkce_buyuk_harf(metin: str) -> str:\n\nThe function converts the given Turkish text to uppercase according to Turkish language rules. Characters that are not letters (digits, spaces, punctuation) must remain unchanged. Use exactly the function name and signature given above.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\n\ndef turkce_buyuk_harf(metin: str) -> str:\n\nFonksiyon, verilen Türkçe metni Türkçe dil kurallarına göre büyük harfe çevirir. Harf olmayan karakterler (rakamlar, boşluklar, noktalama işaretleri) değişmeden kalmalıdır. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "test_dosyasi": "testler/test_G31.py",
+  "referans_dosyasi": "referans/G31.py"
+}
