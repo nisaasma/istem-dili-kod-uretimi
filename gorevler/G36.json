@@ -1,0 +1,11 @@
+{
+  "gorev_no": "G36",
+  "kategori": "türkiye'ye özgü",
+  "zorluk": "kolay",
+  "fonksiyon_adi": "ascii_yap",
+  "fonksiyon_imzasi": "def ascii_yap(metin: str) -> str:",
+  "istem_en": "Write a Python function with the following signature:\n\ndef ascii_yap(metin: str) -> str:\n\nThe function replaces the letters specific to the Turkish alphabet in the given text with their closest equivalents in the English alphabet (for example, to create a URL or a username). Uppercase letters must stay uppercase and lowercase letters must stay lowercase. All other characters must remain unchanged. Use exactly the function name and signature given above.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\n\ndef ascii_yap(metin: str) -> str:\n\nFonksiyon, verilen metindeki Türk alfabesine özgü harfleri İngiliz alfabesindeki en yakın karşılıklarıyla değiştirir (örneğin bir URL veya kullanıcı adı oluşturmak için). Büyük harfler büyük, küçük harfler küçük kalmalıdır. Diğer tüm karakterler değişmeden kalmalıdır. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "test_dosyasi": "testler/test_G36.py",
+  "referans_dosyasi": "referans/G36.py"
+}
