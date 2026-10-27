@@ -1,0 +1,11 @@
+{
+  "gorev_no": "G30",
+  "kategori": "türkiye'ye özgü",
+  "zorluk": "kolay",
+  "fonksiyon_adi": "resmi_tatil_mi",
+  "fonksiyon_imzasi": "def resmi_tatil_mi(tarih: date) -> bool:",
+  "istem_en": "Write a Python function with the following signature:\n\ndef resmi_tatil_mi(tarih: date) -> bool:\n\nThe parameter is a datetime.date object. The function returns True if the given date is one of the fixed-date national public holidays in Turkey (holidays that fall on the same day every year), otherwise False. Religious holidays (Ramazan Bayramı and Kurban Bayramı), their eves, and half-day holidays are not included. Use exactly the function name and signature given above.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\n\ndef resmi_tatil_mi(tarih: date) -> bool:\n\nParametre bir datetime.date nesnesidir. Fonksiyon, verilen tarih Türkiye'deki sabit tarihli ulusal resmi tatillerden (her yıl aynı güne denk gelen tatillerden) biriyse True, değilse False döndürür. Dini bayramlar (Ramazan Bayramı ve Kurban Bayramı), arife günleri ve yarım gün tatiller dahil değildir. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "test_dosyasi": "testler/test_G30.py",
+  "referans_dosyasi": "referans/G30.py"
+}

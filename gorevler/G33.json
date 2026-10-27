@@ -1,0 +1,11 @@
+{
+  "gorev_no": "G33",
+  "kategori": "türkiye'ye özgü",
+  "zorluk": "orta",
+  "fonksiyon_adi": "sayiyi_yaziya_cevir",
+  "fonksiyon_imzasi": "def sayiyi_yaziya_cevir(sayi: int) -> str:",
+  "istem_en": "Write a Python function with the following signature:\n\ndef sayiyi_yaziya_cevir(sayi: int) -> str:\n\nThe function converts the given integer into words in Turkish, as it would be written out on a check or an invoice. The number is between 0 and 999999999 (inclusive). Write all words in lowercase and separate every word with a single space. Use exactly the function name and signature given above.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\n\ndef sayiyi_yaziya_cevir(sayi: int) -> str:\n\nFonksiyon, verilen tam sayıyı bir çek veya faturada yazıldığı gibi Türkçe yazıya çevirir. Sayı 0 ile 999999999 arasındadır (sınırlar dahil). Tüm kelimeleri küçük harfle yaz ve her kelimeyi tek bir boşlukla ayır. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "test_dosyasi": "testler/test_G33.py",
+  "referans_dosyasi": "referans/G33.py"
+}

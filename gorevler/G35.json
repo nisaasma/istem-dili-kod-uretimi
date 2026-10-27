@@ -1,0 +1,11 @@
+{
+  "gorev_no": "G35",
+  "kategori": "türkiye'ye özgü",
+  "zorluk": "zor",
+  "fonksiyon_adi": "hecele",
+  "fonksiyon_imzasi": "def hecele(kelime: str) -> list[str]:",
+  "istem_en": "Write a Python function with the following signature:\n\ndef hecele(kelime: str) -> list[str]:\n\nThe function splits the given Turkish word into its syllables according to Turkish syllabification rules and returns the syllables as a list of strings, in order. The input is a single word consisting only of lowercase Turkish letters and contains at least one vowel. Use exactly the function name and signature given above.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\n\ndef hecele(kelime: str) -> list[str]:\n\nFonksiyon, verilen Türkçe kelimeyi Türkçe hece kurallarına göre hecelerine ayırır ve heceleri sırasıyla bir string listesi olarak döndürür. Girdi, yalnızca küçük Türkçe harflerden oluşan ve en az bir ünlü içeren tek bir kelimedir. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "test_dosyasi": "testler/test_G35.py",
+  "referans_dosyasi": "referans/G35.py"
+}

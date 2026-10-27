@@ -1,0 +1,11 @@
+{
+  "gorev_no": "G25",
+  "kategori": "türkiye'ye özgü",
+  "zorluk": "orta",
+  "fonksiyon_adi": "tc_kimlik_gecerli_mi",
+  "fonksiyon_imzasi": "def tc_kimlik_gecerli_mi(tc: str) -> bool:",
+  "istem_en": "Write a Python function with the following signature:\n\ndef tc_kimlik_gecerli_mi(tc: str) -> bool:\n\nThe function checks whether the given Turkish national identification number (TC Kimlik No) is valid. The number is given as a string. Return True if it is a valid TC Kimlik No, otherwise return False. Use exactly the function name and signature given above.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\n\ndef tc_kimlik_gecerli_mi(tc: str) -> bool:\n\nFonksiyon, verilen T.C. Kimlik Numarasının geçerli olup olmadığını kontrol eder. Numara string olarak verilir. Geçerli bir T.C. Kimlik Numarası ise True, değilse False döndür. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "test_dosyasi": "testler/test_G25.py",
+  "referans_dosyasi": "referans/G25.py"
+}

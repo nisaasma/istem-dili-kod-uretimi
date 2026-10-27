@@ -1,0 +1,11 @@
+{
+  "gorev_no": "G27",
+  "kategori": "türkiye'ye özgü",
+  "zorluk": "zor",
+  "fonksiyon_adi": "vkn_gecerli_mi",
+  "fonksiyon_imzasi": "def vkn_gecerli_mi(vkn: str) -> bool:",
+  "istem_en": "Write a Python function with the following signature:\n\ndef vkn_gecerli_mi(vkn: str) -> bool:\n\nThe function checks whether the given Turkish tax identification number (Vergi Kimlik Numarası, VKN) used for companies is valid. The number is given as a string. Return True if it is a valid VKN, otherwise return False. Use exactly the function name and signature given above.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\n\ndef vkn_gecerli_mi(vkn: str) -> bool:\n\nFonksiyon, şirketler için kullanılan Vergi Kimlik Numarasının (VKN) geçerli olup olmadığını kontrol eder. Numara string olarak verilir. Geçerli bir VKN ise True, değilse False döndür. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "test_dosyasi": "testler/test_G27.py",
+  "referans_dosyasi": "referans/G27.py"
+}

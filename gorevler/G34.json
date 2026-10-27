@@ -1,0 +1,11 @@
+{
+  "gorev_no": "G34",
+  "kategori": "türkiye'ye özgü",
+  "zorluk": "orta",
+  "fonksiyon_adi": "cogul_yap",
+  "fonksiyon_imzasi": "def cogul_yap(kelime: str) -> str:",
+  "istem_en": "Write a Python function with the following signature:\n\ndef cogul_yap(kelime: str) -> str:\n\nThe function returns the plural form of the given Turkish noun, written correctly according to standard Turkish spelling (TDK). The input is a single word consisting only of lowercase Turkish letters and contains at least one vowel. Use exactly the function name and signature given above.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\n\ndef cogul_yap(kelime: str) -> str:\n\nFonksiyon, verilen Türkçe ismin çoğul halini standart Türkçe yazım kurallarına (TDK) uygun şekilde döndürür. Girdi, yalnızca küçük Türkçe harflerden oluşan ve en az bir ünlü içeren tek bir kelimedir. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "test_dosyasi": "testler/test_G34.py",
+  "referans_dosyasi": "referans/G34.py"
+}
