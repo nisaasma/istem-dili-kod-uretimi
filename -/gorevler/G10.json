@@ -1,0 +1,11 @@
+{
+  "gorev_no": "G10",
+  "kategori": "genel - metin işleme",
+  "zorluk": "orta",
+  "fonksiyon_adi": "most_frequent_word",
+  "fonksiyon_imzasi": "def most_frequent_word(text: str) -> str:",
+  "istem_en": "Write a Python function with the following signature:\n\ndef most_frequent_word(text: str) -> str:\n\nThe function returns the word that occurs most often in the given text. Words are separated by one or more whitespace characters. Uppercase and lowercase letters are treated as the same, and the word is returned in lowercase. If several words have the same highest count, return the one that comes first in alphabetical order. If the text is empty or contains only whitespace, raise a ValueError. If the input is not a string, raise a TypeError. Use exactly the function name and signature given above.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\n\ndef most_frequent_word(text: str) -> str:\n\nFonksiyon, verilen metinde en çok geçen kelimeyi döndürür. Kelimeler bir veya daha fazla boşluk karakteriyle ayrılır. Büyük ve küçük harfler aynı kabul edilir ve kelime küçük harfle döndürülür. Birden fazla kelime aynı en yüksek sayıda geçiyorsa alfabetik sırada ilk gelen döndürülür. Metin boşsa veya yalnızca boşluk karakterlerinden oluşuyorsa ValueError fırlat. Girdi bir string değilse TypeError fırlat. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "test_dosyasi": "testler/test_G10.py",
+  "referans_dosyasi": "referans/G10.py"
+}

@@ -1,0 +1,11 @@
+{
+  "gorev_no": "G03",
+  "kategori": "genel - metin işleme",
+  "zorluk": "kolay",
+  "fonksiyon_adi": "count_vowels",
+  "fonksiyon_imzasi": "def count_vowels(text: str) -> int:",
+  "istem_en": "Write a Python function with the following signature:\n\ndef count_vowels(text: str) -> int:\n\nThe function returns the number of vowels in the given text. Only the letters a, e, i, o, u are counted as vowels, in both lowercase and uppercase. All other characters are not counted. If the text is empty, return 0. If the input is not a string, raise a TypeError. Use exactly the function name and signature given above.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\n\ndef count_vowels(text: str) -> int:\n\nFonksiyon, verilen metindeki sesli harf sayısını döndürür. Sesli harf olarak yalnızca a, e, i, o, u harfleri sayılır; küçük ve büyük harfler dahildir. Diğer karakterler sayılmaz. Metin boşsa 0 döndür. Girdi bir string değilse TypeError fırlat. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "test_dosyasi": "testler/test_G03.py",
+  "referans_dosyasi": "referans/G03.py"
+}

@@ -1,0 +1,11 @@
+{
+  "gorev_no": "G04",
+  "kategori": "genel - dizi işleme",
+  "zorluk": "kolay",
+  "fonksiyon_adi": "remove_duplicates",
+  "fonksiyon_imzasi": "def remove_duplicates(items: list) -> list:",
+  "istem_en": "Write a Python function with the following signature:\n\ndef remove_duplicates(items: list) -> list:\n\nThe function returns a new list containing the elements of the given list without duplicates. Each element appears only once, and the order of first appearance is preserved. The original list must not be modified. If the list is empty, return an empty list. If the input is not a list, raise a TypeError. Use exactly the function name and signature given above.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\n\ndef remove_duplicates(items: list) -> list:\n\nFonksiyon, verilen listenin elemanlarını tekrarsız olarak içeren yeni bir liste döndürür. Her eleman yalnızca bir kez yer alır ve elemanların ilk görülme sırası korunur. Orijinal liste değiştirilmemelidir. Liste boşsa boş liste döndür. Girdi bir liste değilse TypeError fırlat. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "test_dosyasi": "testler/test_G04.py",
+  "referans_dosyasi": "referans/G04.py"
+}

@@ -1,0 +1,11 @@
+{
+  "gorev_no": "G05",
+  "kategori": "genel - dizi işleme",
+  "zorluk": "kolay",
+  "fonksiyon_adi": "second_largest",
+  "fonksiyon_imzasi": "def second_largest(numbers: list) -> int:",
+  "istem_en": "Write a Python function with the following signature:\n\ndef second_largest(numbers: list) -> int:\n\nThe function returns the second largest distinct number in the given list of integers. Repeated values are counted only once. For example, for [5, 5, 3] the result is 3. If the list contains fewer than two distinct numbers, raise a ValueError. If the input is not a list, raise a TypeError. Use exactly the function name and signature given above.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\n\ndef second_largest(numbers: list) -> int:\n\nFonksiyon, verilen tam sayı listesindeki birbirinden farklı sayılar arasında en büyük ikinci sayıyı döndürür. Tekrar eden değerler yalnızca bir kez sayılır. Örneğin [5, 5, 3] için sonuç 3'tür. Listede birbirinden farklı ikiden az sayı varsa ValueError fırlat. Girdi bir liste değilse TypeError fırlat. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "test_dosyasi": "testler/test_G05.py",
+  "referans_dosyasi": "referans/G05.py"
+}

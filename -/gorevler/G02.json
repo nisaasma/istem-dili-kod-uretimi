@@ -1,0 +1,11 @@
+{
+  "gorev_no": "G02",
+  "kategori": "genel - metin işleme",
+  "zorluk": "kolay",
+  "fonksiyon_adi": "is_palindrome",
+  "fonksiyon_imzasi": "def is_palindrome(text: str) -> bool:",
+  "istem_en": "Write a Python function with the following signature:\n\ndef is_palindrome(text: str) -> bool:\n\nThe function returns True if the given text is a palindrome, otherwise False. Only letters and digits are considered; spaces and punctuation are ignored. Uppercase and lowercase letters are treated as the same. An empty string is a palindrome. If the input is not a string, raise a TypeError. Use exactly the function name and signature given above.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\n\ndef is_palindrome(text: str) -> bool:\n\nFonksiyon, verilen metin bir palindrom ise True, değilse False döndürür. Yalnızca harfler ve rakamlar dikkate alınır; boşluklar ve noktalama işaretleri yok sayılır. Büyük ve küçük harfler aynı kabul edilir. Boş string bir palindromdur. Girdi bir string değilse TypeError fırlat. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "test_dosyasi": "testler/test_G02.py",
+  "referans_dosyasi": "referans/G02.py"
+}

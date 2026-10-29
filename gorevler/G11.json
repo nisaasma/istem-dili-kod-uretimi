@@ -1,0 +1,11 @@
+{
+  "gorev_no": "G11",
+  "kategori": "genel - dizi işleme",
+  "zorluk": "zor",
+  "fonksiyon_adi": "flatten",
+  "fonksiyon_imzasi": "def flatten(items: list) -> list:",
+  "istem_en": "Write a Python function with the following signature:\n\ndef flatten(items: list) -> list:\n\nThe function takes a list that may contain nested lists at any depth and returns a new flat list containing all non-list elements in their original order. For example, [1, [2, [3, 4]], 5] becomes [1, 2, 3, 4, 5]. Empty nested lists contribute no elements. If the list is empty, return an empty list. The original list must not be modified. If the input is not a list, raise a TypeError. Use exactly the function name and signature given above.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\n\ndef flatten(items: list) -> list:\n\nFonksiyon, herhangi bir derinlikte iç içe listeler içerebilen bir liste alır ve liste olmayan tüm elemanları orijinal sıralarıyla içeren yeni, düz bir liste döndürür. Örneğin [1, [2, [3, 4]], 5] listesi [1, 2, 3, 4, 5] olur. Boş iç listeler sonuca eleman eklemez. Liste boşsa boş liste döndür. Orijinal liste değiştirilmemelidir. Girdi bir liste değilse TypeError fırlat. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "test_dosyasi": "testler/test_G11.py",
+  "referans_dosyasi": "referans/G11.py"
+}
