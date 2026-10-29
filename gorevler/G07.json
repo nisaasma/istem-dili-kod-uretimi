@@ -5,7 +5,7 @@
   "fonksiyon_adi": "is_anagram",
   "fonksiyon_imzasi": "def is_anagram(first: str, second: str) -> bool:",
   "istem_en": "Write a Python function with the following signature:\n\ndef is_anagram(first: str, second: str) -> bool:\n\nThe function returns True if the two given texts are anagrams of each other, otherwise False. Two texts are anagrams if they contain exactly the same letters the same number of times, in any order. Spaces are ignored, and uppercase and lowercase letters are treated as the same. Two empty strings are anagrams. If either input is not a string, raise a TypeError. Use exactly the function name and signature given above.",
-  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\n\ndef is_anagram(first: str, second: str) -> bool:\n\nFonksiyon, verilen iki metin birbirinin anagramı ise True, değilse False döndürür. İki metin aynı harfleri aynı sayıda ve herhangi bir sırada içeriyorsa birbirinin anagramıdır. Boşluklar yok sayılır; büyük ve küçük harfler aynı kabul edilir. İki boş string birbirinin anagramıdır. Girdilerden biri bir string değilse TypeError fırlat. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\n\ndef is_anagram(first: str, second: str) -> bool:\n\nFonksiyon, verilen iki metin birbirinin anagramı ise True, değilse False döndürür. İki metin tam olarak aynı harfleri aynı sayıda ve herhangi bir sırada içeriyorsa birbirinin anagramıdır. Boşluklar yok sayılır; büyük ve küçük harfler aynı kabul edilir. İki boş string birbirinin anagramıdır. Girdilerden biri bir string değilse TypeError fırlat. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
   "test_dosyasi": "testler/test_G07.py",
   "referans_dosyasi": "referans/G07.py"
 }

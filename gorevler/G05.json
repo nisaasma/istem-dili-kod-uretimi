@@ -1,6 +1,6 @@
 {
   "gorev_no": "G05",
-  "kategori": "genel - dizi işleme",
+  "kategori": "genel - liste işleme",
   "zorluk": "kolay",
   "fonksiyon_adi": "second_largest",
   "fonksiyon_imzasi": "def second_largest(numbers: list) -> int:",

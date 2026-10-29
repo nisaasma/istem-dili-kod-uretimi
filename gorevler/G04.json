@@ -1,6 +1,6 @@
 {
   "gorev_no": "G04",
-  "kategori": "genel - dizi işleme",
+  "kategori": "genel - liste işleme",
   "zorluk": "kolay",
   "fonksiyon_adi": "remove_duplicates",
   "fonksiyon_imzasi": "def remove_duplicates(items: list) -> list:",
