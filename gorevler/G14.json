@@ -1,0 +1,11 @@
+{
+  "gorev_no": "G14",
+  "kategori": "matematik",
+  "zorluk": "kolay",
+  "fonksiyon_adi": "fibonacci",
+  "fonksiyon_imzasi": "def fibonacci(n: int) -> int:",
+  "istem_en": "Write a Python function with the following signature:\ndef fibonacci(n: int) -> int:\n\nThe function returns the n-th Fibonacci number (0-indexed, where fibonacci(0) = 0 and fibonacci(1) = 1). If n is negative, raise a ValueError. If n is not an integer, raise a TypeError. Use exactly the function name and signature given above.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\ndef fibonacci(n: int) -> int:\n\nFonksiyon, n. Fibonacci sayısını döndürür (0 tabanlı indeksleme; fibonacci(0) = 0 ve fibonacci(1) = 1'dir). n negatif ise ValueError fırlat. Girdi bir tam sayı değilse TypeError fırlat. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "test_dosyasi": "testler/test_G14.py",
+  "referans_dosyasi": "referans/G14.py"
+}

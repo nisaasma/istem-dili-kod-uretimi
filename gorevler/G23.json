@@ -1,0 +1,11 @@
+{
+  "gorev_no": "G23",
+  "kategori": "veri yapıları",
+  "zorluk": "kolay",
+  "fonksiyon_adi": "merge_sorted_lists",
+  "fonksiyon_imzasi": "def merge_sorted_lists(list1: list[int], list2: list[int]) -> list[int]:",
+  "istem_en": "Write a Python function with the following signature:\ndef merge_sorted_lists(list1: list[int], list2: list[int]) -> list[int]:\n\nThe function merges two sorted integer lists into a single sorted list in ascending order. If any input is not a list, raise a TypeError. Use exactly the function name and signature given above.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\ndef merge_sorted_lists(list1: list[int], list2: list[int]) -> list[int]:\n\nFonksiyon, sıralı iki tam sayı listesini artan sırada tek bir sıralı liste olarak birleştirir ve döndürür. Girdilerden herhangi biri liste değilse TypeError fırlat. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "test_dosyasi": "testler/test_G23.py",
+  "referans_dosyasi": "referans/G23.py"
+}

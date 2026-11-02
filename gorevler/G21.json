@@ -1,0 +1,11 @@
+{
+  "gorev_no": "G21",
+  "kategori": "veri yapıları",
+  "zorluk": "orta",
+  "fonksiyon_adi": "top_k_frequent",
+  "fonksiyon_imzasi": "def top_k_frequent(nums: list[int], k: int) -> list[int]:",
+  "istem_en": "Write a Python function with the following signature:\ndef top_k_frequent(nums: list[int], k: int) -> list[int]:\n\nThe function returns the k most frequent elements in the list nums, sorted in descending order of their frequency. If frequencies are equal, smaller numbers come first. If inputs are invalid, raise a TypeError. Use exactly the function name and signature given above.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\ndef top_k_frequent(nums: list[int], k: int) -> list[int]:\n\nFonksiyon, nums listesindeki en sık tekrar eden k elemanı sıklıklarına göre azalan sırada bir liste olarak döndürür. Sıklıklar eşit ise küçük sayılar önce gelir. Girdiler geçersiz ise TypeError fırlat. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "test_dosyasi": "testler/test_G21.py",
+  "referans_dosyasi": "referans/G21.py"
+}

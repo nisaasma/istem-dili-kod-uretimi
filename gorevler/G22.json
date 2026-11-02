@@ -1,0 +1,11 @@
+{
+  "gorev_no": "G22",
+  "kategori": "veri yapıları",
+  "zorluk": "kolay",
+  "fonksiyon_adi": "reverse_words",
+  "fonksiyon_imzasi": "def reverse_words(sentence: str) -> str:",
+  "istem_en": "Write a Python function with the following signature:\ndef reverse_words(sentence: str) -> str:\n\nThe function returns a new string with the order of words reversed, separated by a single space. Leading and trailing whitespaces are removed. If sentence is not a string, raise a TypeError. Use exactly the function name and signature given above.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\ndef reverse_words(sentence: str) -> str:\n\nFonksiyon, kelimelerin sırasını tersine çevirerek tek bir boşluk ile ayrılmış yeni bir string döndürür. Baştaki ve sondaki boşluklar temizlenir. sentence bir string değilse TypeError fırlat. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "test_dosyasi": "testler/test_G22.py",
+  "referans_dosyasi": "referans/G22.py"
+}

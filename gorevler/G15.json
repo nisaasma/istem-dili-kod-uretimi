@@ -1,0 +1,11 @@
+{
+  "gorev_no": "G15",
+  "kategori": "matematik",
+  "zorluk": "kolay",
+  "fonksiyon_adi": "digit_sum",
+  "fonksiyon_imzasi": "def digit_sum(n: int) -> int:",
+  "istem_en": "Write a Python function with the following signature:\ndef digit_sum(n: int) -> int:\n\nThe function returns the sum of the digits of the given integer. The negative sign is ignored. If n is not an integer, raise a TypeError. Use exactly the function name and signature given above.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\ndef digit_sum(n: int) -> int:\n\nFonksiyon, verilen tam sayının basamakları toplamını döndürür. Negatif işareti dikkate alınmaz. Girdi bir tam sayı değilse TypeError fırlat. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "test_dosyasi": "testler/test_G15.py",
+  "referans_dosyasi": "referans/G15.py"
+}

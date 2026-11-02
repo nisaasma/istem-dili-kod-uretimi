@@ -1,0 +1,11 @@
+{
+  "gorev_no": "G19",
+  "kategori": "veri yapıları",
+  "zorluk": "orta",
+  "fonksiyon_adi": "is_valid_parentheses",
+  "fonksiyon_imzasi": "def is_valid_parentheses(s: str) -> bool:",
+  "istem_en": "Write a Python function with the following signature:\ndef is_valid_parentheses(s: str) -> bool:\n\nThe function returns True if the parentheses in the given string are valid and balanced, otherwise False. Supported bracket types are (), [], {}. If s is empty, return True. If s is not a string, raise a TypeError. Use exactly the function name and signature given above.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\ndef is_valid_parentheses(s: str) -> bool:\n\nFonksiyon, verilen string içindeki parantezler geçerli ve dengeli ise True, aksi halde False döndürür. Desteklenen parantez tipleri (), [], {} karakterleridir. s boş ise True döndürür. s bir string değilse TypeError fırlat. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "test_dosyasi": "testler/test_G19.py",
+  "referans_dosyasi": "referans/G19.py"
+}

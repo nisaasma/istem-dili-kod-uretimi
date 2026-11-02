@@ -1,0 +1,11 @@
+{
+  "gorev_no": "G24",
+  "kategori": "veri yapıları",
+  "zorluk": "orta",
+  "fonksiyon_adi": "flatten_list",
+  "fonksiyon_imzasi": "def flatten_list(nested_list: list) -> list:",
+  "istem_en": "Write a Python function with the following signature:\ndef flatten_list(nested_list: list) -> list:\n\nThe function takes a nested list of arbitrarily deep lists and returns a single flat list containing all the elements in order. If nested_list is not a list, raise a TypeError. Use exactly the function name and signature given above.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\ndef flatten_list(nested_list: list) -> list:\n\nFonksiyon, rastgele derinlikte iç içe geçmiş bir listeyi alır ve tüm elemanları sırasıyla içeren tek boyutlu düz bir liste döndürür. nested_list bir liste değilse TypeError fırlat. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "test_dosyasi": "testler/test_G24.py",
+  "referans_dosyasi": "referans/G24.py"
+}

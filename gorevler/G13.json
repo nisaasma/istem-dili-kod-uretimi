@@ -1,0 +1,11 @@
+{
+  "gorev_no": "G13",
+  "kategori": "matematik",
+  "zorluk": "kolay",
+  "fonksiyon_adi": "primes_up_to",
+  "fonksiyon_imzasi": "def primes_up_to(n: int) -> list[int]:",
+  "istem_en": "Write a Python function with the following signature:\ndef primes_up_to(n: int) -> list[int]:\n\nThe function returns a list of all prime numbers less than or equal to n in ascending order. If n is less than 2, return an empty list. If n is not an integer, raise a TypeError. Use exactly the function name and signature given above.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\ndef primes_up_to(n: int) -> list[int]:\n\nFonksiyon, n sayısına eşit veya n sayısından küçük tüm asal sayıları artan sırada bir liste olarak döndürür. n 2'den küçük ise boş bir liste döndürür. Girdi bir tam sayı değilse TypeError fırlat. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "test_dosyasi": "testler/test_g13.py",
+  "referans_dosyasi": "referans/g13.py"
+}
