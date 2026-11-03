@@ -1,11 +1,11 @@
 {
   "gorev_no": "G22",
-  "kategori": "veri yapıları",
-  "zorluk": "kolay",
-  "fonksiyon_adi": "reverse_words",
-  "fonksiyon_imzasi": "def reverse_words(sentence: str) -> str:",
-  "istem_en": "Write a Python function with the following signature:\ndef reverse_words(sentence: str) -> str:\n\nThe function returns a new string with the order of words reversed, separated by a single space. Leading and trailing whitespaces are removed. If sentence is not a string, raise a TypeError. Use exactly the function name and signature given above.",
-  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\ndef reverse_words(sentence: str) -> str:\n\nFonksiyon, kelimelerin sırasını tersine çevirerek tek bir boşluk ile ayrılmış yeni bir string döndürür. Baştaki ve sondaki boşluklar temizlenir. sentence bir string değilse TypeError fırlat. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "kategori": "veri yapilari",
+  "zorluk": "orta",
+  "fonksiyon_adi": "matris_dondur",
+  "fonksiyon_imzasi": "def matris_dondur(matris: list[list[int]]) -> list[list[int]]:",
+  "istem_en": "Write a Python function with the following signature:\ndef matris_dondur(matris: list[list[int]]) -> list[list[int]]:\n\nThe function rotates an N x N two-dimensional list of integers (square matrix) 90 degrees clockwise and returns a new rotated list. If the input is not a list, if the rows are not lists, or if elements are not integers, raise a TypeError. If the matrix is empty or not a square matrix, raise a ValueError. Use exactly the function name and signature given above.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\ndef matris_dondur(matris: list[list[int]]) -> list[list[int]]:\n\nFonksiyon, N x N boyutundaki iki boyutlu tamsayı listesini (kare matrisi) saat yönünde 90 derece döndürür ve yeni döndürülmüş bir liste döndürür. Girdi bir liste değilse, satırlar liste değilse veya elemanlar tamsayı değilse TypeError fırlat. Matris boşsa veya kare matris değilse ValueError fırlat. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
   "test_dosyasi": "testler/test_G22.py",
   "referans_dosyasi": "referans/G22.py"
 }

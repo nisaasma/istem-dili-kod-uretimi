@@ -1,44 +1,69 @@
-"""G22 - reverse_words testleri."""
+"""G22 - matris_dondur testleri."""
 from yardimci import aday_modulu, hata_bekle
 
-reverse_words = aday_modulu().reverse_words
+matris_dondur = aday_modulu().matris_dondur
 
+def test_1x1_matris():
+    assert matris_dondur([[5]]) == [[5]]
 
-def test_reverse_words_temel():
-    assert reverse_words("the sky is blue") == "blue is sky the"
+def test_2x2_matris():
+    girdi = [
+        [1, 2],
+        [3, 4]
+    ]
+    beklenen = [
+        [3, 1],
+        [4, 2]
+    ]
+    assert matris_dondur(girdi) == beklenen
 
+def test_3x3_matris():
+    girdi = [
+        [1, 2, 3],
+        [4, 5, 6],
+        [7, 8, 9]
+    ]
+    beklenen = [
+        [7, 4, 1],
+        [8, 5, 2],
+        [9, 6, 3]
+    ]
+    assert matris_dondur(girdi) == beklenen
 
-def test_reverse_words_turkce_cumle():
-    assert reverse_words("merhaba dunya kodlama") == "kodlama dunya merhaba"
+def test_negatif_ve_sifir_elemanlar():
+    girdi = [
+        [-1, 0],
+        [0, -2]
+    ]
+    beklenen = [
+        [0, -1],
+        [-2, 0]
+    ]
+    assert matris_dondur(girdi) == beklenen
 
+def test_orijinal_matris_degismez():
+    girdi = [[1, 2], [3, 4]]
+    sonuc = matris_dondur(girdi)
+    assert sonuc is not girdi
+    assert girdi == [[1, 2], [3, 4]]
 
-def test_reverse_words_basta_sonda_bosluklar():
-    assert reverse_words("  hello world  ") == "world hello"
+def test_gecersiz_ana_tip_str():
+    hata_bekle(TypeError, matris_dondur, "matris")
 
+def test_gecersiz_ana_tip_int():
+    hata_bekle(TypeError, matris_dondur, 123)
 
-def test_reverse_words_arada_coklu_bosluklar():
-    assert reverse_words("a good   example") == "example good a"
+def test_gecersiz_satir_tipi():
+    hata_bekle(TypeError, matris_dondur, [[1, 2], "satir"])
 
+def test_gecersiz_eleman_tipi_float():
+    hata_bekle(TypeError, matris_dondur, [[1, 2], [3, 4.5]])
 
-def test_reverse_words_tek_kelime():
-    assert reverse_words("Python") == "Python"
+def test_gecersiz_eleman_tipi_bool():
+    hata_bekle(TypeError, matris_dondur, [[1, True], [3, 4]])
 
+def test_bos_matris_hatasi():
+    hata_bekle(ValueError, matris_dondur, [])
 
-def test_reverse_words_bos_string():
-    assert reverse_words("") == ""
-
-
-def test_reverse_words_sadece_bosluklar():
-    assert reverse_words("    ") == ""
-
-
-def test_reverse_words_iki_kelime():
-    assert reverse_words("sol sag") == "sag sol"
-
-
-def test_reverse_words_gecersiz_sayi_tipi():
-    hata_bekle(TypeError, reverse_words, 12345)
-
-
-def test_reverse_words_gecersiz_liste_tipi():
-    hata_bekle(TypeError, reverse_words, ["kelime"])
+def test_kare_olmayan_matris_hatasi():
+    hata_bekle(ValueError, matris_dondur, [[1, 2, 3], [4, 5, 6]])
