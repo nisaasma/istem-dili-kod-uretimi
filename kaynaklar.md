@@ -28,13 +28,13 @@
 ## 4. Kod Kalitesi ve Statik Analiz (Ceren'in Katkısı)
 | Kaynak | Yıl / Yayın | Ne Yaptı? | Bizim İçin Önemi |
 |---|---|---|---|
-| Siddiq & Santos (*Quality of AI Code*) | 2023, IEEE/ACM MSR | LLM tarafından üretilen kodları Pylint, Flake8 ve Radon ile analiz etti; kod kokularını (code smells) inceledi. | Deneyimizde Pylint ve Radon (siklomatik karmaşıklık) kullanmamızın doğrudan akademik referansı. |
-| Yetiştiren vd. (*Evaluating Code Quality*) | 2023, arXiv / IEEE Access | GitHub Copilot ve LLM'lerin kod kalitesini geçerlilik, doğruluk ve karmaşıklık (radon CC) boyutunda ölçtü. | Türkçe ve İngilizce istemlerle üretilen kodların okunabilirlik ve karmaşıklık farkını savunma zemini. |
+| Siddiq & Santos (*Quality of AI Code*) | 2022, IEEE SCAM | LLM tarafından üretilen kodları Pylint ve Bandit ile analiz etti; kod kokularını (code smells) ve güvenlik açıklarını inceledi. | Deneyimizde statik analiz aracı olarak Pylint kullanmamızın doğrudan akademik referansı. |
+| Yetiştiren vd. (*Evaluating Code Quality*) | 2023, arXiv:2304.10778 | GitHub Copilot ve LLM'lerin ürettiği kodların kalitesini SonarQube kullanarak geçerlilik, doğruluk ve sürdürülebilirlik boyutlarında değerlendirdi. | Türkçe ve İngilizce istemlerle üretilen kodların kod standartları ve kalitesi açısından karşılaştırılmasının savunma zemini. |
 
 ---
 
 ### Bizim Farkımız (Özgün Değer)
-1. **Türkiye'ye Özgü Görevler (G25–G36):** Kültürel ve yerel kuralların (TC Kimlik, IBAN, KDV vb.) istem diliyle etkileşimi ilk kez ölçülüyor.
+1. **Türkiye'ye Özgü Görevler (G25–G36):** Kültürel ve yerel kuralların (TC Kimlik algoritması, IBAN çözümleme vb.) istem diliyle etkileşimi bildiğimiz kadarıyla ilk kez kapsamlı olarak ölçülüyor.
 2. **Elle Yapılmış Kontrollü Çeviri:** Makine çevirisi yerine sıkı çeviri kurallarıyla hazırlanmış görevler.
 3. **2026 Güncel Modelleri:** Önceki Türkçe çalışmalarının eski GPT-3.5/4 sınırını aşması.
 4. **Kod Kalitesi ve Dil Karışımı Analizi:** Yalnızca test geçme oranı değil; Pylint puanı, siklomatik karmaşıklık ve değişken adı/yorum dili analizi.
