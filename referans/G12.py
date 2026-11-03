@@ -1,12 +1,13 @@
-def is_balanced(text: str) -> bool:
-    if not isinstance(text, str):
-        raise TypeError("text bir string olmalı")
-    eslesme = {")": "(", "]": "[", "}": "{"}
-    yigin = []
-    for c in text:
-        if c in "([{":
-            yigin.append(c)
-        elif c in eslesme:
-            if not yigin or yigin.pop() != eslesme[c]:
-                return False
-    return not yigin
+def longest_common_prefix(words: list) -> str:
+    if not isinstance(words, list):
+        raise TypeError("words bir liste olmalı")
+    for kelime in words:
+        if not isinstance(kelime, str):
+            raise TypeError("listedeki tüm elemanlar string olmalı")
+    if not words:
+        return ""
+    onek = words[0]
+    for kelime in words[1:]:
+        while not kelime.startswith(onek):
+            onek = onek[:-1]
+    return onek

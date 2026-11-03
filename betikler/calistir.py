@@ -7,6 +7,8 @@ Kullanım (proje ana klasöründen):
 
 Üretilen kod dosyalarının adı şu biçimde olmalı:  <model>_<gorevno>_<dil>.py
   örnek: model2_G01_tr.py , model2_G01_en.py
+
+Model sürümü ve tarih, uretilen_kodlar/modeller.csv dosyasından okunur ve sonuç tablosuna eklenir.
 """
 import csv
 import json
@@ -21,17 +23,26 @@ GOREVLER = ANA_KLASOR / "gorevler"
 REFERANS = ANA_KLASOR / "referans"
 URETILEN = ANA_KLASOR / "uretilen_kodlar"
 SONUC_CSV = ANA_KLASOR / "sonuclar" / "sonuclar.csv"
+MODELLER_CSV = URETILEN / "modeller.csv"
 KOSUCU = Path(__file__).resolve().parent / "_kosucu.py"
 
 IMPORT_ZAMAN_SINIRI = 10  # saniye
 TEST_ZAMAN_SINIRI = 20    # saniye
 
 SUTUNLAR = [
-    "model", "gorev_no", "dil", "dosya",
+    "model", "model_surumu", "hesap_turu", "uretim_tarihi", "gorev_no", "dil", "dosya",
     "sozdizimi_ok", "import_ok", "fonksiyon_var",
     "gecen_test", "toplam_test", "tamami_gecti",
     "hata_turu", "hata_detay", "calistirma_tarihi",
 ]
+
+
+def model_bilgileri():
+    """uretilen_kodlar/modeller.csv -> {"model2": {"model_surumu": ..., "hesap_turu": ..., "uretim_tarihi": ...}}"""
+    if not MODELLER_CSV.exists():
+        return {}
+    with open(MODELLER_CSV, encoding="utf-8-sig", newline="") as f:
+        return {satir["model"].strip(): satir for satir in csv.DictReader(f) if satir.get("model")}
 
 
 def gorev_bilgisi(gorev_no):
@@ -137,6 +148,8 @@ def hepsini_calistir():
         print("uretilen_kodlar/ klasöründe test edilecek .py dosyası yok.")
         return
     tarih = datetime.now().strftime("%Y-%m-%d %H:%M")
+    modeller = model_bilgileri()
+    eksik_modeller = set()
     satirlar = []
     for yol in dosyalar:
         try:
@@ -146,7 +159,14 @@ def hepsini_calistir():
             continue
         s = kodu_test_et(yol, gorev_no)
         ozet_yaz(yol.name, s)
-        satirlar.append({"model": model, "gorev_no": gorev_no, "dil": dil, "dosya": yol.name,
+        bilgi = modeller.get(model, {})
+        if not bilgi:
+            eksik_modeller.add(model)
+        satirlar.append({"model": model,
+                         "model_surumu": bilgi.get("model_surumu", ""),
+                         "hesap_turu": bilgi.get("hesap_turu", ""),
+                         "uretim_tarihi": bilgi.get("uretim_tarihi", ""),
+                         "gorev_no": gorev_no, "dil": dil, "dosya": yol.name,
                          **s, "calistirma_tarihi": tarih})
 
     SONUC_CSV.parent.mkdir(exist_ok=True)
@@ -155,6 +175,9 @@ def hepsini_calistir():
         yazici = csv.DictWriter(f, fieldnames=SUTUNLAR)
         yazici.writeheader()
         yazici.writerows(satirlar)
+    if eksik_modeller:
+        print(f"\nUYARI: Şu modellerin sürüm/tarih bilgisi uretilen_kodlar/modeller.csv dosyasında yok: "
+              f"{', '.join(sorted(eksik_modeller))}")
     gecen = sum(r["tamami_gecti"] for r in satirlar)
     print(f"\n{len(satirlar)} kod test edildi, {gecen} tanesi tüm testleri geçti.")
     print(f"Sonuçlar: {SONUC_CSV.relative_to(ANA_KLASOR)}")
