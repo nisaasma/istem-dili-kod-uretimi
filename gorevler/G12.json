@@ -5,7 +5,7 @@
   "fonksiyon_adi": "longest_common_prefix",
   "fonksiyon_imzasi": "def longest_common_prefix(words: list) -> str:",
   "istem_en": "Write a Python function with the following signature:\n\ndef longest_common_prefix(words: list) -> str:\n\nThe function returns the longest common prefix shared by all strings in the given list. If the list is empty or the strings have no common prefix, return an empty string. Uppercase and lowercase letters are treated as different characters. If the input is not a list, or if any element is not a string, raise a TypeError. Use exactly the function name and signature given above.",
-  "istem_tr": "BURAYA TÜRKÇE ÇEVİRİ YAZILACAK",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\n\ndef longest_common_prefix(words: list) -> str:\n\nFonksiyon, verilen listedeki tüm stringlerin en uzun ortak önekini döndürür. Liste boşsa veya stringlerin ortak bir öneki yoksa boş string döndür. Büyük ve küçük harfler farklı karakterler kabul edilir. Girdi bir liste değilse veya elemanlardan herhangi biri string değilse TypeError fırlat. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
   "test_dosyasi": "testler/test_G12.py",
   "referans_dosyasi": "referans/G12.py"
 }
