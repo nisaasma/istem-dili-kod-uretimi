@@ -1,11 +1,11 @@
 {
   "gorev_no": "G18",
-  "kategori": "matematik",
+  "kategori": "genel - matematik",
   "zorluk": "orta",
   "fonksiyon_adi": "find_median",
   "fonksiyon_imzasi": "def find_median(numbers: list[float]) -> float:",
-  "istem_en": "Write a Python function with the following signature:\ndef find_median(numbers: list[float]) -> float:\n\nThe function returns the median of a non-empty list of numbers. If the list is empty, raise a ValueError. If numbers is not a list or contains non-numeric values, raise a TypeError. Use exactly the function name and signature given above.",
-  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\ndef find_median(numbers: list[float]) -> float:\n\nFonksiyon, boş olmayan bir sayı listesinin medyanını döndürür. Liste boş ise ValueError fırlat. numbers bir liste değilse veya sayısal olmayan değerler içeriyorsa TypeError fırlat. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "istem_en": "Write a Python function with the following signature:\n\ndef find_median(numbers: list[float]) -> float:\n\nThe function returns the median of a non-empty list of numbers. If the list is empty, raise a ValueError. If numbers is not a list or contains non-numeric values, raise a TypeError. Use exactly the function name and signature given above.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\n\ndef find_median(numbers: list[float]) -> float:\n\nFonksiyon, boş olmayan bir sayı listesinin medyanını döndürür. Liste boş ise ValueError fırlat. numbers bir liste değilse veya sayısal olmayan değerler içeriyorsa TypeError fırlat. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
   "test_dosyasi": "testler/test_G18.py",
   "referans_dosyasi": "referans/G18.py"
 }

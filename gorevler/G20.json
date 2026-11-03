@@ -1,11 +1,11 @@
 {
   "gorev_no": "G20",
-  "kategori": "veri yapıları",
+  "kategori": "genel - veri yapıları",
   "zorluk": "orta",
   "fonksiyon_adi": "binary_search",
   "fonksiyon_imzasi": "def binary_search(arr: list[int], target: int) -> int:",
-  "istem_en": "Write a Python function with the following signature:\ndef binary_search(arr: list[int], target: int) -> int:\n\nThe function searches for target in a sorted list of integers arr using the binary search algorithm. It returns the index of target if found, otherwise -1. If inputs are of invalid types, raise a TypeError. Use exactly the function name and signature given above.",
-  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\ndef binary_search(arr: list[int], target: int) -> int:\n\nFonksiyon, sıralı bir tam sayı listesi olan arr içinde ikili arama algoritması kullanarak target değerini arar. target bulunursa indeksini, bulunamazsa -1 döndürür. Girdiler geçersiz tipte ise TypeError fırlat. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "istem_en": "Write a Python function with the following signature:\n\ndef binary_search(arr: list[int], target: int) -> int:\n\nThe function searches for target in a sorted list of integers arr using the binary search algorithm. It returns the index of target if found, otherwise -1. If inputs are of invalid types, raise a TypeError. Use exactly the function name and signature given above.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\n\ndef binary_search(arr: list[int], target: int) -> int:\n\nFonksiyon, sıralı bir tam sayı listesi olan arr içinde ikili arama algoritması kullanarak target değerini arar. target bulunursa indeksini, bulunamazsa -1 döndürür. Girdiler geçersiz tipte ise TypeError fırlat. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
   "test_dosyasi": "testler/test_G20.py",
   "referans_dosyasi": "referans/G20.py"
 }
