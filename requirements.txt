@@ -1,0 +1,9 @@
+# Projede kullanılan Python paketleri
+# Kurulum: python -m pip install -r requirements.txt
+
+# Testler (betikler/calistir.py, testler/)
+pytest>=8.0
+
+# Kod kalitesi ölçümü (betikler/kalite_olcum.py)
+pylint>=3.0
+radon>=6.0
