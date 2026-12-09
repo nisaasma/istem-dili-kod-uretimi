@@ -1,4 +1,4 @@
 model,model_surumu,hesap_turu,uretim_tarihi,sorumlu,notlar
 model1,,,,İrem,
-model2,,,,Nisa Nur,
 model3,,,,Ceren,
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,Nisa Nur,"72 istemin hepsi ayrı geçici sohbette verildi (Claude tarayıcı otomasyonuyla, istem metni karakter karakter doğrulanarak); sıcaklık web arayüzünde ayarlanamıyor, varsayılan; G31_tr teknik hata nedeniyle yeni sohbette bir kez tekrar soruldu"
