@@ -5,7 +5,7 @@
   "fonksiyon_adi": "is_valid_parentheses",
   "fonksiyon_imzasi": "def is_valid_parentheses(s: str) -> bool:",
   "istem_en": "Write a Python function with the following signature:\n\ndef is_valid_parentheses(s: str) -> bool:\n\nThe function takes a string s containing bracket characters and returns True if the brackets are balanced and closed in the correct order, otherwise False. If the input is not a string, raise a TypeError. Use exactly the function name and signature given above.",
-  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\n\ndef is_valid_parentheses(s: str) -> bool:\n\nFonksiyon parantez karakterleri içeren bir s metni alır; parantezler dengeli ve doğru sırada kapatılmış ise True, değilse False döndür. Girdi bir metin değilse TypeError fırlat. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
+  "istem_tr": "Aşağıdaki imzaya sahip bir Python fonksiyonu yaz:\n\ndef is_valid_parentheses(s: str) -> bool:\n\nFonksiyon parantez karakterleri içeren bir s string'i alır; parantezler dengeli ve doğru sırada kapatılmış ise True, değilse False döndür. Girdi bir string değilse TypeError fırlat. Yukarıda verilen fonksiyon adını ve imzayı aynen kullan.",
   "test_dosyasi": "testler/test_G19.py",
   "referans_dosyasi": "referans/G19.py"
 }
