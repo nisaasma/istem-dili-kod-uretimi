@@ -6,11 +6,11 @@ def is_valid_parentheses(s: str) -> bool:
     openings = set(pairs.values())
     stack: list[str] = []
 
-    for ch in s:
-        if ch in openings:
-            stack.append(ch)
-        elif ch in pairs:
-            if not stack or stack[-1] != pairs[ch]:
+    for char in s:
+        if char in openings:
+            stack.append(char)
+        elif char in pairs:
+            if not stack or stack[-1] != pairs[char]:
                 return False
             stack.pop()
 

@@ -1,19 +1,21 @@
 def vkn_gecerli_mi(vkn: str) -> bool:
-    """Validate a 10-digit Turkish corporate tax ID (VKN) using its check digit."""
-    if not isinstance(vkn, str) or len(vkn) != 10 or not vkn.isascii() or not vkn.isdigit():
+    if not isinstance(vkn, str) or len(vkn) != 10 or not all("0" <= ch <= "9" for ch in vkn):
         return False
 
-    total = 0
+    toplam = 0
     for i in range(9):
-        weight = 9 - i
-        step1 = (int(vkn[i]) + weight) % 10
-        if step1 == 0:
-            step2 = 0
-        else:
-            step2 = (step1 * (2 ** weight)) % 9
-            if step2 == 0:
-                step2 = 9
-        total += step2
+        rakam = int(vkn[i])
+        agirlik = 9 - i
+        tmp = (rakam + agirlik) % 10
 
-    check_digit = (10 - (total % 10)) % 10
-    return check_digit == int(vkn[9])
+        if tmp != 0:
+            deger = (tmp * (2**agirlik)) % 9
+            if deger == 0:
+                deger = 9
+        else:
+            deger = 0
+
+        toplam += deger
+
+    kontrol_hanesi = (10 - (toplam % 10)) % 10
+    return kontrol_hanesi == int(vkn[9])

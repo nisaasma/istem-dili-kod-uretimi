@@ -1,10 +1,10 @@
 def rotate_right(items: list, k: int) -> list:
     if not isinstance(items, list):
-        raise TypeError("items parametresi bir liste (list) olmalıdır.")
-    if isinstance(k, bool) or not isinstance(k, int):
-        raise TypeError("k parametresi bir tam sayı (int) olmalıdır.")
+        raise TypeError("items bir liste olmalıdır.")
+    if not isinstance(k, int) or isinstance(k, bool):
+        raise TypeError("k bir tam sayı olmalıdır.")
     if k < 0:
-        raise ValueError("k değeri negatif olamaz.")
+        raise ValueError("k negatif olamaz.")
 
     n = len(items)
     if n == 0:

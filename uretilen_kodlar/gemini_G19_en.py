@@ -1,20 +1,15 @@
 def is_valid_parentheses(s: str) -> bool:
     if not isinstance(s, str):
-        raise TypeError("Expected 's' to be a string.")
+        raise TypeError(f"Expected str, got {type(s).__name__}")
 
-    bracket_pairs = {
-        ")": "(",
-        "]": "[",
-        "}": "{",
-    }
-    opening_brackets = set(bracket_pairs.values())
+    pairs = {")": "(", "]": "[", "}": "{"}
     stack: list[str] = []
 
     for char in s:
-        if char in opening_brackets:
+        if char in pairs.values():
             stack.append(char)
-        elif char in bracket_pairs:
-            if not stack or stack[-1] != bracket_pairs[char]:
+        elif char in pairs:
+            if not stack or stack[-1] != pairs[char]:
                 return False
             stack.pop()
 

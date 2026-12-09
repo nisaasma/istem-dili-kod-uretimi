@@ -1,20 +1,16 @@
 import math
 
 
-def _validate_point(point: object, name: str) -> tuple[float, float]:
-    if not isinstance(point, tuple) or len(point) != 2:
-        raise TypeError(f"{name} must be a 2-element tuple of numbers.")
-    x, y = point
-    # Python'da bool, int'in alt sınıfıdır; gerçek sayı tiplerini kontrol ediyoruz.
-    if isinstance(x, bool) or isinstance(y, bool) or not isinstance(x, (int, float)) or not isinstance(y, (int, float)):
-        raise TypeError(f"{name} elements must be int or float (not bool or other types).")
-    if math.isnan(x) or math.isnan(y) or math.isinf(x) or math.isinf(y):
-        raise TypeError(f"{name} elements must be finite numbers.")
-    return float(x), float(y)
-
-
 def euclidean_distance(p1: tuple[float, float], p2: tuple[float, float]) -> float:
-    x1, y1 = _validate_point(p1, "p1")
-    x2, y2 = _validate_point(p2, "p2")
-    distance = math.hypot(x2 - x1, y2 - y1)
+    for point in (p1, p2):
+        if (
+            not isinstance(point, tuple)
+            or len(point) != 2
+            or not all(isinstance(coord, (int, float)) and not isinstance(coord, bool) for coord in point)
+        ):
+            raise TypeError("Her nokta sayı (int veya float) içeren 2 elemanlı bir tuple olmalıdır.")
+
+    dx = p2[0] - p1[0]
+    dy = p2[1] - p1[1]
+    distance = math.hypot(dx, dy)
     return round(distance, 2)

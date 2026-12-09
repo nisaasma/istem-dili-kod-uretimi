@@ -10,4 +10,5 @@ def most_frequent_word(text: str) -> str:
         raise ValueError("Metin boş olamaz veya yalnızca boşluk karakterlerinden oluşamaz.")
 
     counts = Counter(words)
-    return min(counts.items(), key=lambda item: (-item[1], item[0]))[0]
+    most_common_word, _ = min(counts.items(), key=lambda item: (-item[1], item[0]))
+    return most_common_word

@@ -1,5 +1,5 @@
 def ascii_yap(metin: str) -> str:
-    donusum_tablosu = str.maketrans({
+    donusum = str.maketrans({
         "ç": "c",
         "Ç": "C",
         "ğ": "g",
@@ -13,4 +13,4 @@ def ascii_yap(metin: str) -> str:
         "ü": "u",
         "Ü": "U",
     })
-    return metin.translate(donusum_tablosu)
+    return metin.translate(donusum)

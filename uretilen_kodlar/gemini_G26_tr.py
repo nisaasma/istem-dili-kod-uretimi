@@ -1,26 +1,25 @@
-import re
-
-
 def tr_iban_gecerli_mi(iban: str) -> bool:
     if not isinstance(iban, str):
         return False
 
     # Tüm boşlukları kaldır ve büyük harfe çevir
-    temiz_iban = re.sub(r"\s+", "", iban).upper()
+    temiz_iban = "".join(iban.split()).upper()
 
-    # Türkiye IBAN'ı toplam 26 karakter olmalıdır:
-    # TR (2) + Kontrol basamağı (2) + Banka kodu (5) + Rezerv (1) + Hesap no (16)
-    if not re.fullmatch(r"TR\d{24}", temiz_iban):
+    # Türkiye IBAN'ı 'TR' ile başlamalı ve toplam 26 karakter olmalıdır
+    if len(temiz_iban) != 26 or not temiz_iban.startswith("TR"):
         return False
 
-    # İlk 4 karakteri (TRxx) sona taşı
-    duzenlenmis = temiz_iban[4:] + temiz_iban[:4]
+    # İlk 2 karakterden sonraki 24 karakter yalnızca rakamlardan oluşmalıdır
+    if not temiz_iban[2:].isdigit():
+        return False
 
-    # Harfleri sayısal karşılıklarına çevir (A=10, B=11, ..., Z=35)
+    # İlk 4 karakteri (TR + 2 kontrol hanesi) sona taşı
+    yer_degismis = temiz_iban[4:] + temiz_iban[:4]
+
+    # Harfleri sayısal karşılıklarına çevir (A=10, B=11, ..., Z=35; T=29, R=27)
     sayisal_metin = "".join(
-        str(int(karakter, 36)) if karakter.isalpha() else karakter
-        for karakter in duzenlenmis
+        str(int(ch, 36)) if ch.isalpha() else ch for ch in yer_degismis
     )
 
-    # Mod 97 doğrulaması: geçerli IBAN için kalan 1 olmalıdır
+    # Mod 97 kontrolü: sonuç 1 olmalıdır
     return int(sayisal_metin) % 97 == 1

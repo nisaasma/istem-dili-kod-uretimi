@@ -1,14 +1,14 @@
 def second_largest(numbers: list) -> int:
     if not isinstance(numbers, list):
-        raise TypeError("Girdi bir liste olmalıdır.")
+        raise TypeError("Girdi bir liste (list) olmalıdır.")
 
     largest: int | None = None
     second: int | None = None
 
     for item in numbers:
-        # Python'da bool sınıfı int'ten türediği için True/False değerlerini hariç tutuyoruz
+        # Python'da bool, int'in alt sınıfıdır; yalnızca tam sayıları kabul edelim
         if isinstance(item, bool) or not isinstance(item, int):
-            raise TypeError("Liste yalnızca tam sayılardan oluşmalıdır.")
+            raise TypeError("Liste yalnızca tam sayılar (int) içermelidir.")
 
         if largest is None or item > largest:
             second = largest
@@ -17,6 +17,6 @@ def second_largest(numbers: list) -> int:
             second = item
 
     if second is None:
-        raise ValueError("Listede birbirinden farklı en az iki sayı bulunmalıdır.")
+        raise ValueError("Listede birbirinden farklı en az iki sayı olmalıdır.")
 
     return second

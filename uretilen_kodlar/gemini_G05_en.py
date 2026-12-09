@@ -1,20 +1,20 @@
 def second_largest(numbers: list) -> int:
     if not isinstance(numbers, list):
-        raise TypeError("Expected a list of integers.")
+        raise TypeError("Expected 'numbers' to be a list.")
 
-    first: int | None = None
+    largest: int | None = None
     second: int | None = None
 
-    for value in numbers:
-        if not isinstance(value, int) or isinstance(value, bool):
-            raise TypeError("All elements in numbers must be integers.")
+    for num in numbers:
+        if isinstance(num, bool) or not isinstance(num, int):
+            raise TypeError("All elements in 'numbers' must be integers.")
 
-        if first is None or value > first:
-            if value != first:
-                second = first
-                first = value
-        elif value != first and (second is None or value > second):
-            second = value
+        if largest is None or num > largest:
+            if num != largest:
+                second = largest
+                largest = num
+        elif num != largest and (second is None or num > second):
+            second = num
 
     if second is None:
         raise ValueError("List must contain at least two distinct integers.")

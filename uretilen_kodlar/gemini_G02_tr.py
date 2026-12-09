@@ -1,6 +1,6 @@
 def is_palindrome(text: str) -> bool:
     if not isinstance(text, str):
-        raise TypeError("Girdi bir string (str) olmalıdır.")
+        raise TypeError("text must be a str")
 
-    cleaned = "".join(ch.lower() for ch in text if ch.isalnum())
-    return cleaned == cleaned[::-1]
+    filtered = [ch.casefold() for ch in text if ch.isalnum()]
+    return filtered == filtered[::-1]

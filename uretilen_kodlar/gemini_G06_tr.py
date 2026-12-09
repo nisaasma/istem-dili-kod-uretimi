@@ -1,6 +1,6 @@
 def reverse_words(sentence: str) -> str:
     if not isinstance(sentence, str):
-        raise TypeError("Girdi bir string (str) olmalıdır.")
+        raise TypeError("Girdi bir string olmalıdır.")
 
     words = sentence.split()
     return " ".join(reversed(words))

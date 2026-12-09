@@ -1,4 +1,5 @@
 def factorial(n: int) -> int:
+    """Calculate the factorial of a non-negative integer n."""
     if isinstance(n, bool) or not isinstance(n, int):
         raise TypeError("n must be an integer.")
     if n < 0:

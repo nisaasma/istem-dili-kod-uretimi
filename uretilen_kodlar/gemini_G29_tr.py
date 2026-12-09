@@ -2,14 +2,12 @@ def tl_bicimlendir(tutar: float) -> str:
     if tutar < 0:
         raise ValueError("Tutar sıfır veya pozitif olmalıdır.")
 
-    # İki ondalık basamağa yuvarla ve standart biçimlendir (ör. "1234567.89")
-    ham = f"{tutar:.2f}"
-    tam_kisim, ondalik_kisim = ham.split(".")
+    # Ondalık ve tam kısmı iki basamak kesinlikle yuvarlayarak ayır
+    ondalikli_str = f"{tutar:.2f}"
+    tam_kisim, ondalik_kisim = ondalikli_str.split(".")
 
-    # Binlik ayırıcı olarak nokta ekle
-    tam_kisim_noktali = ".".join(
-        tam_kisim[max(i - 3, 0) : i]
-        for i in range(len(tam_kisim), 0, -3)
-    )
+    # Tam kısımda binlik ayırıcı olarak nokta (.) kullan
+    binlik_tam_kisim = f"{int(tam_kisim):,}".replace(",", ".")
 
-    return f"{tam_kisim_noktali},{ondalik_kisim} ₺"
+    # Ondalık kısımda virgül (,) kullan ve sonuna boşluk + ₺ ekle
+    return f"{binlik_tam_kisim},{ondalik_kisim} ₺"

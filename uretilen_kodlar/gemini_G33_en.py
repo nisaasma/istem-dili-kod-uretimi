@@ -1,6 +1,6 @@
 def sayiyi_yaziya_cevir(sayi: int) -> str:
     if not isinstance(sayi, int) or isinstance(sayi, bool) or not (0 <= sayi <= 999_999_999):
-        raise ValueError("sayi must be an integer between 0 and 999999999 inclusive.")
+        raise ValueError("sayi 0 ile 999999999 arasinda bir tam sayi olmalidir.")
 
     if sayi == 0:
         return "sıfır"
@@ -27,11 +27,11 @@ def sayiyi_yaziya_cevir(sayi: int) -> str:
 
         return parcalar
 
+    sonuc: list[str] = []
+
     milyon = sayi // 1_000_000
     bin = (sayi % 1_000_000) // 1_000
     kalan = sayi % 1_000
-
-    sonuc: list[str] = []
 
     if milyon > 0:
         sonuc.extend(uc_basamak_cevir(milyon))

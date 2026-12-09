@@ -1,17 +1,16 @@
 def ascii_yap(metin: str) -> str:
-    """Replace Turkish-specific letters with their closest English alphabet equivalents."""
     donusum_tablosu = str.maketrans({
-        "Ç": "C",
         "ç": "c",
-        "Ğ": "G",
+        "Ç": "C",
         "ğ": "g",
-        "İ": "I",
+        "Ğ": "G",
         "ı": "i",
-        "Ö": "O",
+        "İ": "I",
         "ö": "o",
-        "Ş": "S",
+        "Ö": "O",
         "ş": "s",
-        "Ü": "U",
+        "Ş": "S",
         "ü": "u",
+        "Ü": "U",
     })
     return metin.translate(donusum_tablosu)

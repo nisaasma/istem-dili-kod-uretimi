@@ -1,34 +1,39 @@
 def hecele(kelime: str) -> list[str]:
     unluler = set("aeıioöuü")
-    heceler: list[str] = []
+    if not kelime:
+        return []
+
+    # Her karakteri ünlü (True) veya ünsüz (False) olarak etiketle
+    tipler = [ch in unluler for ch in kelime]
     n = len(kelime)
-    i = 0
 
-    while i < n:
-        # Hece başındaki ünsüzleri al
-        end = i
-        while end < n and kelime[end] not in unluler:
-            end += 1
+    # Ünlülerin indekslerini bul
+    unlu_indeksleri = [i for i, is_v in enumerate(tipler) if is_v]
 
-        # Hecenin ünlüsünü al
-        if end < n:
-            end += 1
+    # Her hecenin başlangıç indeksini belirle
+    baslangiclar = [0]
+    for idx in range(len(unlu_indeksleri) - 1):
+        v1 = unlu_indeksleri[idx]
+        v2 = unlu_indeksleri[idx + 1]
+        # İki ünlü arasındaki ünsüz sayısı
+        aradaki_unsuz = v2 - v1 - 1
 
-        # Sonraki ünlünün konumunu bul
-        sonraki_unlu = end
-        while sonraki_unlu < n and kelime[sonraki_unlu] not in unluler:
-            sonraki_unlu += 1
-
-        if sonraki_unlu < n:
-            ara_unsuz_sayisi = sonraki_unlu - end
-            # İki ünlü arasında birden fazla ünsüz varsa ilki bu hecede kalır
-            if ara_unsuz_sayisi >= 2:
-                end += 1
+        if aradaki_unsuz == 0:
+            # Ünlü + Ünlü -> ikinci ünlü yeni hece başlatır
+            baslangiclar.append(v2)
+        elif aradaki_unsuz == 1:
+            # Ünlü + Ünsüz + Ünlü -> ünsüz sonraki heceye geçer
+            baslangiclar.append(v1 + 1)
+        elif aradaki_unsuz == 2:
+            # Ünlü + Ünsüz1 + Ünsüz2 + Ünlü -> ilk ünsüz kalır, ikinci ünsüz sonraki heceye geçer
+            baslangiclar.append(v1 + 2)
         else:
-            # Kelime sonunda kalan ünsüzleri bu heceye ekle
-            end = n
+            # 3 veya daha fazla ünsüz -> ilk ikisi kalır, üçüncüsü sonraki heceye geçer
+            baslangiclar.append(v1 + 3)
 
-        heceler.append(kelime[i:end])
-        i = end
+    heceler = []
+    for i, bas in enumerate(baslangiclar):
+        son = baslangiclar[i + 1] if i + 1 < len(baslangiclar) else n
+        heceler.append(kelime[bas:son])
 
     return heceler

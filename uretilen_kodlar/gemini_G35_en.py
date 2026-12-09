@@ -1,4 +1,12 @@
-VOWELS = set("aeıioöuü")
+SESLILER = frozenset("aeıioöuü")
+
+# Common onset consonant pairs kept together when preceded by another consonant
+# (e.g., "ek-stra", "kon-tras-t", "pro-je")
+ONSET_PAIRS = frozenset({
+    "bl", "br", "dr", "fl", "fr", "gl", "gr",
+    "kl", "kr", "pl", "pr", "sk", "sl", "sm",
+    "sn", "sp", "st", "tr", "vr",
+})
 
 
 def hecele(kelime: str) -> list[str]:
@@ -6,32 +14,42 @@ def hecele(kelime: str) -> list[str]:
     if not kelime:
         return []
 
-    # Locate the index of each vowel in the word.
-    vowel_indices = [i for i, ch in enumerate(kelime) if ch in VOWELS]
-    if not vowel_indices:
-        return [kelime]
+    n = len(kelime)
+    # Mark indices where a new syllable begins
+    starts = [False] * n
+    starts[0] = True
 
-    syllables: list[str] = []
-    start = 0
+    # Find all vowel positions
+    vowel_indices = [i for i, ch in enumerate(kelime) if ch in SESLILER]
 
-    for idx_pos in range(len(vowel_indices) - 1):
-        curr_v = vowel_indices[idx_pos]
-        next_v = vowel_indices[idx_pos + 1]
-        consonants_between = next_v - curr_v - 1
+    # Each vowel after the first anchors a new syllable.
+    # Determine how many preceding consonants attach to this syllable.
+    for idx_pos in range(1, len(vowel_indices)):
+        v_curr = vowel_indices[idx_pos]
+        v_prev = vowel_indices[idx_pos - 1]
 
-        if consonants_between == 0:
-            # Adjacent vowels (e.g., loanwords): split right after the current vowel.
-            split_at = curr_v + 1
-        elif consonants_between == 1:
-            # V-C-V -> V | C-V (single consonant attaches to the next syllable).
-            split_at = curr_v + 1
+        # Consonants strictly between the previous vowel and current vowel
+        cons_start = v_prev + 1
+        cons_end = v_curr  # exclusive
+        cons_count = cons_end - cons_start
+
+        if cons_count == 0:
+            # Adjacent vowels (e.g., "saat" -> "sa-at", "şiir" -> "şi-ir")
+            starts[v_curr] = True
+        elif cons_count == 1:
+            # Single consonant between vowels goes to the following syllable (V-CV)
+            starts[cons_start] = True
         else:
-            # V-C1-C2... -> V-C1 | C2... (first consonant closes the current syllable).
-            split_at = curr_v + 2
+            # Two or more consonants between vowels:
+            # Normally the last consonant attaches to the new syllable (VC-CV),
+            # unless the last two form a recognized onset cluster preceded by a consonant.
+            split_at = cons_end - 1
+            if cons_count >= 3:
+                pair = kelime[cons_end - 2 : cons_end]
+                if pair in ONSET_PAIRS:
+                    split_at = cons_end - 2
+            starts[split_at] = True
 
-        syllables.append(kelime[start:split_at])
-        start = split_at
-
-    # Append the final syllable through the end of the word.
-    syllables.append(kelime[start:])
-    return syllables
+    # Slice the word at each syllable start
+    cut_positions = [i for i, is_start in enumerate(starts) if is_start] + [n]
+    return [kelime[cut_positions[i] : cut_positions[i + 1]] for i in range(len(cut_positions) - 1)]

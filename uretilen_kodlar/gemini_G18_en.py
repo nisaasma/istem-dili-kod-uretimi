@@ -1,18 +1,23 @@
+import math
+
+
 def find_median(numbers: list[float]) -> float:
     if not isinstance(numbers, list):
-        raise TypeError("Expected 'numbers' to be a list.")
+        raise TypeError("numbers must be a list")
 
     if len(numbers) == 0:
-        raise ValueError("'numbers' must not be empty.")
+        raise ValueError("numbers must not be empty")
 
-    for item in numbers:
-        if isinstance(item, bool) or not isinstance(item, (int, float)):
-            raise TypeError(f"All elements must be numeric; got {type(item).__name__}.")
+    for value in numbers:
+        # Exclude booleans since bool is a subclass of int in Python
+        if isinstance(value, bool) or not isinstance(value, (int, float)) or math.isnan(value):
+            raise TypeError("numbers must contain only numeric values")
 
-    sorted_nums = sorted(numbers)
-    mid = len(sorted_nums) // 2
+    sorted_numbers = sorted(numbers)
+    n = len(sorted_numbers)
+    mid = n // 2
 
-    if len(sorted_nums) % 2 == 1:
-        return float(sorted_nums[mid])
+    if n % 2 == 1:
+        return float(sorted_numbers[mid])
 
-    return (sorted_nums[mid - 1] + sorted_nums[mid]) / 2.0
+    return (sorted_numbers[mid - 1] + sorted_numbers[mid]) / 2.0

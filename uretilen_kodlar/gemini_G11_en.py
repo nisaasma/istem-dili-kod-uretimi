@@ -3,13 +3,9 @@ def flatten(items: list) -> list:
         raise TypeError("Expected a list")
 
     result: list = []
-
-    def _collect(current: list) -> None:
-        for element in current:
-            if isinstance(element, list):
-                _collect(element)
-            else:
-                result.append(element)
-
-    _collect(items)
+    for item in items:
+        if isinstance(item, list):
+            result.extend(flatten(item))
+        else:
+            result.append(item)
     return result

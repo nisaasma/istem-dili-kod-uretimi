@@ -1,16 +1,13 @@
 def find_median(numbers: list[float]) -> float:
-    """Boş olmayan bir sayısal listenin medyanını döndürür."""
     if not isinstance(numbers, list):
-        raise TypeError("numbers bir liste olmalıdır.")
+        raise TypeError("numbers must be a list.")
 
     if len(numbers) == 0:
-        raise ValueError("numbers listesi boş olamaz.")
+        raise ValueError("numbers must not be empty.")
 
-    # Python'da bool türü int'ten türediği için (isinstance(True, int) == True)
-    # bool değerleri sayısal olmayan değer olarak ele alıyoruz.
     for item in numbers:
         if isinstance(item, bool) or not isinstance(item, (int, float)):
-            raise TypeError("Liste yalnızca sayısal (int veya float) değerler içermelidir.")
+            raise TypeError("numbers must contain only numeric values.")
 
     sorted_numbers = sorted(numbers)
     n = len(sorted_numbers)

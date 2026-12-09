@@ -1,4 +1,9 @@
 def binary_search(arr: list[int], target: int) -> int:
+    """
+    Sıralı bir tam sayı listesinde (arr) ikili arama (binary search) ile target değerini arar.
+    Bulunursa indeksini, bulunamazsa -1 döndürür.
+    Girdiler geçersiz tipte ise TypeError fırlatır.
+    """
     if not isinstance(arr, list) or not all(
         type(item) is int for item in arr
     ):

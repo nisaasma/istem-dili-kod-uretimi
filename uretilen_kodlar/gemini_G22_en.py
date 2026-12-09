@@ -1,4 +1,5 @@
 def matris_dondur(matris: list[list[int]]) -> list[list[int]]:
+    """Rotate an N x N matrix of integers 90 degrees clockwise."""
     if not isinstance(matris, list):
         raise TypeError("Matris bir liste olmalıdır.")
 
@@ -13,7 +14,6 @@ def matris_dondur(matris: list[list[int]]) -> list[list[int]]:
         if len(satir) != n:
             raise ValueError("Matris kare (N x N) olmalıdır.")
         for eleman in satir:
-            # bool is a subclass of int in Python, so exclude bool explicitly
             if isinstance(eleman, bool) or not isinstance(eleman, int):
                 raise TypeError("Matris elemanları tam sayı (int) olmalıdır.")
 
