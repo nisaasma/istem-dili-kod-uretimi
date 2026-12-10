@@ -7,3 +7,5 @@ pytest>=8.0
 # Kod kalitesi ölçümü (betikler/kalite_olcum.py)
 pylint>=3.0
 radon>=6.0
+# İstatistik testi (betikler/kalite_karsilastirma.py)
+scipy>=1.10
