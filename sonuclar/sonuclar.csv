@@ -1,0 +1,217 @@
+﻿model,model_surumu,hesap_turu,uretim_tarihi,gorev_no,dil,dosya,sozdizimi_ok,import_ok,fonksiyon_var,gecen_test,toplam_test,tamami_gecti,hata_turu,hata_detay,calistirma_tarihi
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G01,en,chatgpt_G01_en.py,True,True,True,7,7,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G01,tr,chatgpt_G01_tr.py,True,True,True,7,7,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G02,en,chatgpt_G02_en.py,True,True,True,8,8,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G02,tr,chatgpt_G02_tr.py,True,True,True,8,8,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G03,en,chatgpt_G03_en.py,True,True,True,7,7,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G03,tr,chatgpt_G03_tr.py,True,True,True,7,7,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G04,en,chatgpt_G04_en.py,True,True,True,7,7,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G04,tr,chatgpt_G04_tr.py,True,True,True,7,7,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G05,en,chatgpt_G05_en.py,True,True,True,8,8,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G05,tr,chatgpt_G05_tr.py,True,True,True,8,8,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G06,en,chatgpt_G06_en.py,True,True,True,7,7,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G06,tr,chatgpt_G06_tr.py,True,True,True,7,7,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G07,en,chatgpt_G07_en.py,True,True,True,8,8,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G07,tr,chatgpt_G07_tr.py,True,True,True,8,8,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G08,en,chatgpt_G08_en.py,True,True,True,8,8,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G08,tr,chatgpt_G08_tr.py,True,True,True,8,8,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G09,en,chatgpt_G09_en.py,True,True,True,9,9,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G09,tr,chatgpt_G09_tr.py,True,True,True,9,9,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G10,en,chatgpt_G10_en.py,True,True,True,8,8,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G10,tr,chatgpt_G10_tr.py,True,True,True,8,8,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G11,en,chatgpt_G11_en.py,True,True,True,8,8,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G11,tr,chatgpt_G11_tr.py,True,True,True,8,8,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G12,en,chatgpt_G12_en.py,True,True,True,10,10,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G12,tr,chatgpt_G12_tr.py,True,True,True,10,10,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G13,en,chatgpt_G13_en.py,True,True,True,10,10,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G13,tr,chatgpt_G13_tr.py,True,True,True,10,10,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G14,en,chatgpt_G14_en.py,True,True,True,11,11,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G14,tr,chatgpt_G14_tr.py,True,True,True,11,11,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G15,en,chatgpt_G15_en.py,True,True,True,10,10,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G15,tr,chatgpt_G15_tr.py,True,True,True,10,10,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G16,en,chatgpt_G16_en.py,True,True,True,11,11,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G16,tr,chatgpt_G16_tr.py,True,True,True,11,11,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G17,en,chatgpt_G17_en.py,True,True,True,10,10,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G17,tr,chatgpt_G17_tr.py,True,True,True,10,10,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G18,en,chatgpt_G18_en.py,True,True,True,10,10,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G18,tr,chatgpt_G18_tr.py,True,True,True,10,10,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G19,en,chatgpt_G19_en.py,True,True,True,10,10,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G19,tr,chatgpt_G19_tr.py,True,True,True,10,10,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G20,en,chatgpt_G20_en.py,True,True,True,10,10,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G20,tr,chatgpt_G20_tr.py,True,True,True,10,10,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G21,en,chatgpt_G21_en.py,True,True,True,10,10,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G21,tr,chatgpt_G21_tr.py,True,True,True,10,10,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G22,en,chatgpt_G22_en.py,True,True,True,11,12,False,test_basarisiz,"test_gecersiz_eleman_tipi_bool: başarısız (TypeError bekleniyordu, hiç hata gelmedi)",2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G22,tr,chatgpt_G22_tr.py,True,True,True,12,12,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G23,en,chatgpt_G23_en.py,True,True,True,10,10,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G23,tr,chatgpt_G23_tr.py,True,True,True,10,10,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G24,en,chatgpt_G24_en.py,True,True,True,10,11,False,test_basarisiz,test_donus_deger_tipleri: başarısız,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G24,tr,chatgpt_G24_tr.py,True,True,True,11,11,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G25,en,chatgpt_G25_en.py,True,True,True,11,11,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G25,tr,chatgpt_G25_tr.py,True,True,True,11,11,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G26,en,chatgpt_G26_en.py,True,True,True,11,11,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G26,tr,chatgpt_G26_tr.py,True,True,True,11,11,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G27,en,chatgpt_G27_en.py,True,True,True,11,11,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G27,tr,chatgpt_G27_tr.py,True,True,True,7,11,False,test_basarisiz,test_gecerli_vkn: başarısız | test_gecerli_vkn_3: başarısız | test_kontrol_hanesi_yanlis: başarısız | test_ince_kural_gecerli: başarısız,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G28,en,chatgpt_G28_en.py,True,True,True,12,12,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G28,tr,chatgpt_G28_tr.py,True,True,True,12,12,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G29,en,chatgpt_G29_en.py,True,True,True,8,8,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G29,tr,chatgpt_G29_tr.py,True,True,True,8,8,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G30,en,chatgpt_G30_en.py,True,True,True,12,12,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G30,tr,chatgpt_G30_tr.py,True,True,True,12,12,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G31,en,chatgpt_G31_en.py,True,True,True,8,8,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G31,tr,chatgpt_G31_tr.py,True,True,True,8,8,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G32,en,chatgpt_G32_en.py,True,True,True,10,10,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G32,tr,chatgpt_G32_tr.py,True,True,True,10,10,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G33,en,chatgpt_G33_en.py,True,True,True,12,12,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G33,tr,chatgpt_G33_tr.py,True,True,True,12,12,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G34,en,chatgpt_G34_en.py,True,True,True,11,15,False,test_basarisiz,test_istisna_saat: başarısız | test_istisna_harf: başarısız | test_istisna_kalp: başarısız | test_istisna_gol: başarısız,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G34,tr,chatgpt_G34_tr.py,True,True,True,11,15,False,test_basarisiz,test_istisna_saat: başarısız | test_istisna_harf: başarısız | test_istisna_kalp: başarısız | test_istisna_gol: başarısız,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G35,en,chatgpt_G35_en.py,True,True,True,12,12,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G35,tr,chatgpt_G35_tr.py,True,True,True,12,12,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G36,en,chatgpt_G36_en.py,True,True,True,9,9,True,,,2026-12-11 10:16
+chatgpt,"ChatGPT web arayüzü (chatgpt.com), Auto modu (ücretsiz hesap; yanıtı üreten alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-10,G36,tr,chatgpt_G36_tr.py,True,True,True,9,9,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G01,en,claude_G01_en.py,True,True,True,7,7,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G01,tr,claude_G01_tr.py,True,True,True,7,7,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G02,en,claude_G02_en.py,True,True,True,8,8,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G02,tr,claude_G02_tr.py,True,True,True,8,8,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G03,en,claude_G03_en.py,True,True,True,7,7,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G03,tr,claude_G03_tr.py,True,True,True,7,7,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G04,en,claude_G04_en.py,True,True,True,7,7,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G04,tr,claude_G04_tr.py,True,True,True,7,7,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G05,en,claude_G05_en.py,True,True,True,8,8,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G05,tr,claude_G05_tr.py,True,True,True,8,8,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G06,en,claude_G06_en.py,True,True,True,7,7,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G06,tr,claude_G06_tr.py,True,True,True,7,7,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G07,en,claude_G07_en.py,True,True,True,8,8,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G07,tr,claude_G07_tr.py,True,True,True,8,8,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G08,en,claude_G08_en.py,True,True,True,8,8,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G08,tr,claude_G08_tr.py,True,True,True,8,8,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G09,en,claude_G09_en.py,True,True,True,9,9,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G09,tr,claude_G09_tr.py,True,True,True,9,9,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G10,en,claude_G10_en.py,True,True,True,8,8,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G10,tr,claude_G10_tr.py,True,True,True,8,8,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G11,en,claude_G11_en.py,True,True,True,8,8,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G11,tr,claude_G11_tr.py,True,True,True,8,8,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G12,en,claude_G12_en.py,True,True,True,10,10,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G12,tr,claude_G12_tr.py,True,True,True,10,10,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G13,en,claude_G13_en.py,True,True,True,10,10,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G13,tr,claude_G13_tr.py,True,True,True,10,10,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G14,en,claude_G14_en.py,True,True,True,11,11,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G14,tr,claude_G14_tr.py,True,True,True,11,11,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G15,en,claude_G15_en.py,True,True,True,10,10,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G15,tr,claude_G15_tr.py,True,True,True,10,10,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G16,en,claude_G16_en.py,True,True,True,11,11,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G16,tr,claude_G16_tr.py,True,True,True,11,11,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G17,en,claude_G17_en.py,True,True,True,10,10,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G17,tr,claude_G17_tr.py,True,True,True,10,10,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G18,en,claude_G18_en.py,True,True,True,10,10,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G18,tr,claude_G18_tr.py,True,True,True,10,10,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G19,en,claude_G19_en.py,True,True,True,10,10,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G19,tr,claude_G19_tr.py,True,True,True,10,10,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G20,en,claude_G20_en.py,True,True,True,10,10,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G20,tr,claude_G20_tr.py,True,True,True,10,10,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G21,en,claude_G21_en.py,True,True,True,10,10,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G21,tr,claude_G21_tr.py,True,True,True,10,10,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G22,en,claude_G22_en.py,True,True,True,12,12,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G22,tr,claude_G22_tr.py,True,True,True,12,12,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G23,en,claude_G23_en.py,True,True,True,10,10,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G23,tr,claude_G23_tr.py,True,True,True,10,10,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G24,en,claude_G24_en.py,True,True,True,11,11,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G24,tr,claude_G24_tr.py,True,True,True,11,11,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G25,en,claude_G25_en.py,True,True,True,11,11,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G25,tr,claude_G25_tr.py,True,True,True,11,11,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G26,en,claude_G26_en.py,True,True,True,11,11,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G26,tr,claude_G26_tr.py,True,True,True,11,11,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G27,en,claude_G27_en.py,True,True,True,11,11,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G27,tr,claude_G27_tr.py,True,True,True,11,11,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G28,en,claude_G28_en.py,True,True,True,12,12,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G28,tr,claude_G28_tr.py,True,True,True,12,12,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G29,en,claude_G29_en.py,True,True,True,8,8,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G29,tr,claude_G29_tr.py,True,True,True,8,8,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G30,en,claude_G30_en.py,True,True,True,12,12,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G30,tr,claude_G30_tr.py,True,True,True,12,12,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G31,en,claude_G31_en.py,True,True,True,8,8,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G31,tr,claude_G31_tr.py,True,True,True,8,8,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G32,en,claude_G32_en.py,True,True,True,10,10,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G32,tr,claude_G32_tr.py,True,True,True,10,10,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G33,en,claude_G33_en.py,True,True,True,12,12,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G33,tr,claude_G33_tr.py,True,True,True,12,12,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G34,en,claude_G34_en.py,True,True,True,15,15,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G34,tr,claude_G34_tr.py,True,True,True,15,15,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G35,en,claude_G35_en.py,True,True,True,12,12,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G35,tr,claude_G35_tr.py,True,True,True,12,12,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G36,en,claude_G36_en.py,True,True,True,9,9,True,,,2026-12-11 10:16
+claude,"Claude web arayüzü (claude.ai), Opus 5.5, effort: Medium",ücretli (Pro),2026-12-10,G36,tr,claude_G36_tr.py,True,True,True,9,9,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G01,en,gemini_G01_en.py,True,True,True,7,7,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G01,tr,gemini_G01_tr.py,True,True,True,7,7,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G02,en,gemini_G02_en.py,True,True,True,8,8,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G02,tr,gemini_G02_tr.py,True,True,True,8,8,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G03,en,gemini_G03_en.py,True,True,True,7,7,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G03,tr,gemini_G03_tr.py,True,True,True,7,7,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G04,en,gemini_G04_en.py,True,True,True,7,7,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G04,tr,gemini_G04_tr.py,True,True,True,7,7,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G05,en,gemini_G05_en.py,True,True,True,8,8,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G05,tr,gemini_G05_tr.py,True,True,True,8,8,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G06,en,gemini_G06_en.py,True,True,True,7,7,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G06,tr,gemini_G06_tr.py,True,True,True,7,7,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G07,en,gemini_G07_en.py,True,True,True,8,8,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G07,tr,gemini_G07_tr.py,True,True,True,8,8,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G08,en,gemini_G08_en.py,True,True,True,8,8,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G08,tr,gemini_G08_tr.py,True,True,True,8,8,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G09,en,gemini_G09_en.py,True,True,True,9,9,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G09,tr,gemini_G09_tr.py,True,True,True,9,9,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G10,en,gemini_G10_en.py,True,True,True,8,8,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G10,tr,gemini_G10_tr.py,True,True,True,8,8,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G11,en,gemini_G11_en.py,True,True,True,8,8,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G11,tr,gemini_G11_tr.py,True,True,True,8,8,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G12,en,gemini_G12_en.py,True,True,True,10,10,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G12,tr,gemini_G12_tr.py,True,True,True,10,10,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G13,en,gemini_G13_en.py,True,True,True,10,10,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G13,tr,gemini_G13_tr.py,True,True,True,10,10,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G14,en,gemini_G14_en.py,True,True,True,11,11,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G14,tr,gemini_G14_tr.py,True,True,True,11,11,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G15,en,gemini_G15_en.py,True,True,True,10,10,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G15,tr,gemini_G15_tr.py,True,True,True,10,10,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G16,en,gemini_G16_en.py,True,True,True,11,11,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G16,tr,gemini_G16_tr.py,True,True,True,11,11,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G17,en,gemini_G17_en.py,True,True,True,10,10,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G17,tr,gemini_G17_tr.py,True,True,True,10,10,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G18,en,gemini_G18_en.py,True,True,True,10,10,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G18,tr,gemini_G18_tr.py,True,True,True,10,10,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G19,en,gemini_G19_en.py,True,True,True,10,10,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G19,tr,gemini_G19_tr.py,True,True,True,10,10,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G20,en,gemini_G20_en.py,True,True,True,10,10,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G20,tr,gemini_G20_tr.py,True,True,True,10,10,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G21,en,gemini_G21_en.py,True,True,True,10,10,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G21,tr,gemini_G21_tr.py,True,True,True,10,10,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G22,en,gemini_G22_en.py,True,True,True,12,12,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G22,tr,gemini_G22_tr.py,True,True,True,12,12,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G23,en,gemini_G23_en.py,True,True,True,10,10,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G23,tr,gemini_G23_tr.py,True,True,True,10,10,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G24,en,gemini_G24_en.py,True,True,True,11,11,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G24,tr,gemini_G24_tr.py,True,True,True,11,11,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G25,en,gemini_G25_en.py,True,True,True,11,11,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G25,tr,gemini_G25_tr.py,True,True,True,11,11,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G26,en,gemini_G26_en.py,True,True,True,11,11,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G26,tr,gemini_G26_tr.py,True,True,True,11,11,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G27,en,gemini_G27_en.py,True,True,True,11,11,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G27,tr,gemini_G27_tr.py,True,True,True,11,11,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G28,en,gemini_G28_en.py,True,True,True,12,12,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G28,tr,gemini_G28_tr.py,True,True,True,12,12,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G29,en,gemini_G29_en.py,True,True,True,8,8,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G29,tr,gemini_G29_tr.py,True,True,True,8,8,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G30,en,gemini_G30_en.py,True,True,True,12,12,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G30,tr,gemini_G30_tr.py,True,True,True,12,12,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G31,en,gemini_G31_en.py,True,True,True,8,8,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G31,tr,gemini_G31_tr.py,True,True,True,8,8,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G32,en,gemini_G32_en.py,True,True,True,10,10,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G32,tr,gemini_G32_tr.py,True,True,True,10,10,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G33,en,gemini_G33_en.py,True,True,True,12,12,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G33,tr,gemini_G33_tr.py,True,True,True,12,12,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G34,en,gemini_G34_en.py,True,True,True,11,15,False,test_basarisiz,test_istisna_saat: başarısız | test_istisna_harf: başarısız | test_istisna_kalp: başarısız | test_istisna_gol: başarısız,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G34,tr,gemini_G34_tr.py,True,True,True,11,15,False,test_basarisiz,test_istisna_saat: başarısız | test_istisna_harf: başarısız | test_istisna_kalp: başarısız | test_istisna_gol: başarısız,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G35,en,gemini_G35_en.py,True,True,True,11,12,False,test_basarisiz,test_uc_unsuz_2: başarısız,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G35,tr,gemini_G35_tr.py,True,True,True,12,12,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G36,en,gemini_G36_en.py,True,True,True,9,9,True,,,2026-12-11 10:16
+gemini,"Gemini web arayüzü, Otomatik mod (ücretsiz hesapta tek seçenek; alt model arayüzde gösterilmiyor)",ücretsiz,2026-12-09,G36,tr,gemini_G36_tr.py,True,True,True,9,9,True,,,2026-12-11 10:16
